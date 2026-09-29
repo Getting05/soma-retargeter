@@ -1,0 +1,9 @@
+{
+    "name": "astro_p2",
+    "desc": {
+        "urdf_path": "desc/astro_p2_retarget.urdf"
+    },
+    "retarget_configs": {
+        "soma": "configs/soma_to_astro_p2_retargeter_config.json"
+    }
+}
