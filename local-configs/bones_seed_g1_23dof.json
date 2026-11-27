@@ -1,0 +1,12 @@
+{
+    "import_folder": "/data/datasets/BONES-SEED/soma_uniform/bvh",
+    "export_folder": "/data/datasets/BONES-SEED/retargeted/unitree_g1_23dof",
+    "batch_size": 10,
+    "retargeter": "Newton",
+    "retarget_source": "soma",
+    "retarget_target": "unitree_g1_23dof",
+    "retarget_source_facing_direction": "Mujoco",
+    "extra_robot_paths": [
+        "assets/robotics"
+    ]
+}

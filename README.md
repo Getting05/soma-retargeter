@@ -130,3 +130,7 @@ Go to **[Installation](documentation/installation.md)** to prepare Python, Git L
 ---
 
 [Next: Installation →](documentation/installation.md)
+
+## BONES-SEED deployment
+
+See [multi-GPU retargeting, robot configs and remote GUI](docs/retarget-deployment.md).

@@ -14,3 +14,11 @@ wheels/
 
 # Log files, settings
 imgui.ini
+
+# Local datasets, generated results and remote desktop state
+/local-runs/
+/output/
+/.remote-ui/
+/assets/motions/bones_seed
+/assets/motions/bones_seed_preview/
+*.tmp

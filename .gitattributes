@@ -7,3 +7,7 @@
 *.[uU][rR][dD][fF] filter=lfs diff=lfs merge=lfs -text
 *.[pP][nN][gG] filter=lfs diff=lfs merge=lfs -text
 *.[gG][iI][fF] filter=lfs diff=lfs merge=lfs -text
+
+# Locally maintained MJCF configurations (small, reviewable text).
+assets/robotics/astro/astro_p2_29dof/desc/astro_p2_deploy_reduced.xml -filter -diff -merge text
+assets/robotics/unitree/g1_23dof/desc/mjcf/g1_23dof.xml -filter -diff -merge text
