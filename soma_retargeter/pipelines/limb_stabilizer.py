@@ -115,6 +115,7 @@ class LimbStabilizer:
 
             wp.copy(self.joint_q, joint_q)
 
+        wp.copy(self.model.joint_q, self.joint_q.flatten())
         newton.eval_fk(self.model, self.model.joint_q, self.model.joint_qd, self.state)
 
     def current_state(self):
